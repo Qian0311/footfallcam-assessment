@@ -1,7 +1,25 @@
+# Local Python virtual environment (~5.1 GB — recreate via requirements.txt)
 .venv/
+
+# Python caches & local workspace tool config caches
 __pycache__/
 *.pyc
+*.pyo
+.ultralytics/
+.matplotlib/
+
+# Generated synthetic dataset & training runs (reproducible via scripts)
 dataset/
 runs/
-outputs/*.mp4
+
+# Large video files (input test footage & rendered annotated MP4)
 sample.mp4
+outputs/*.mp4
+*.mp4
+
+# Superseded files & PDFs (report is delivered as SOLUTION_REPORT.docx)
+bytetrack_overhead.yaml
+*.pdf
+
+# Microsoft Word temporary lock files
+~$*.docx
