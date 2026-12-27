@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "D:\\Projects\\footfallcam-assessment\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "4428e7307337155c9537d48e38658ed5ff2aa82dc4193ddb0eefd245e7a36aaa",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

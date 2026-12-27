@@ -1,0 +1,20 @@
+# Custom BoT-SORT configuration tuned for static overhead CCTV corridor tracking.
+# Uses native YOLOv8n backbone features (model: auto) for 100% offline ReID appearance
+# matching, avoiding ID switches when non-staff pedestrians pass close to staff.
+
+tracker_type: botsort
+track_high_thresh: 0.25
+track_low_thresh: 0.1
+new_track_thresh: 0.25
+track_buffer: 30
+match_thresh: 0.75
+fuse_score: True
+
+# Static overhead camera — disable global motion compensation to save compute.
+gmc_method: none
+
+# Appearance ReID thresholds (100% offline via detector's native backbone embeddings).
+with_reid: True
+model: auto
+proximity_thresh: 0.50
+appearance_thresh: 0.25
